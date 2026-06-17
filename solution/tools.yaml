@@ -1,0 +1,39 @@
+sources:
+  betty:
+    type: cloud-sql-mysql
+    project: ${CLOUD_SQL_MYSQL_PROJECT}
+    region: ${CLOUD_SQL_MYSQL_REGION}
+    instance: ${CLOUD_SQL_MYSQL_INSTANCE}
+    database: ${CLOUD_SQL_MYSQL_DATABASE}
+    user: ${CLOUD_SQL_MYSQL_USER}
+    password: ${CLOUD_SQL_MYSQL_PASSWORD}
+
+tools:
+  get_all_products:
+    kind: mysql-sql
+    source: betty
+    description: Get all the products
+    statement:
+      select * from products;
+
+  get_product_by_id:
+    kind: mysql-sql
+    source: betty
+    description: Get a product by its ID
+    parameters:
+      - name: id
+        type: integer
+        description: The ID of the product
+    statement:
+      select * from products where id = ?;
+
+  get_product_by_name:
+    kind: mysql-sql
+    source: betty
+    description: Get a product by its Name
+    parameters:
+      - name: name
+        type: string
+        description: The name of the product
+    statement:
+      select * from products where product_name COLLATE utf8mb4_general_ci = ?;
