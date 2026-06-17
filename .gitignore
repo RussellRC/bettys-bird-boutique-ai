@@ -4,7 +4,6 @@
 .env.*.local
 
 # Service account keys - NEVER commit these!
-*.json
 service-account-key.json
 *-key.json
 credentials.json
