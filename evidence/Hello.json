@@ -1,0 +1,1514 @@
+{
+  "id": "59d94265-ce52-40af-bfe5-62cc3e6c153f",
+  "appName": "solution",
+  "userId": "user",
+  "state": {
+    "__session_metadata__": {
+      "displayName": "Hello"
+    }
+  },
+  "events": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "Hello"
+          }
+        ],
+        "role": "user"
+      },
+      "invocationId": "e-4739567d-5996-477c-a504-2327b55717b1",
+      "author": "user",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "nodeInfo": {
+        "path": ""
+      },
+      "id": "11ba1eef-f3f7-4344-b22a-5052da727c79",
+      "timestamp": 1781723106.327911
+    },
+    {
+      "modelVersion": "gemini-2.5-flash",
+      "content": {
+        "parts": [
+          {
+            "text": "Hello! Welcome to Betty's Bird Boutique! How can I help you and your feathered friends today?\n"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "usageMetadata": {
+        "candidatesTokenCount": 22,
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 22
+          }
+        ],
+        "promptTokenCount": 724,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 724
+          }
+        ],
+        "totalTokenCount": 746,
+        "trafficType": "ON_DEMAND"
+      },
+      "avgLogprobs": -0.14734196662902832,
+      "invocationId": "e-4739567d-5996-477c-a504-2327b55717b1",
+      "author": "bettys_bird_boutique_agent",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "nodeInfo": {
+        "path": "bettys_bird_boutique_agent@1"
+      },
+      "id": "7fc91afd-5523-4078-95f7-2bfb01ca863e",
+      "timestamp": 1781723106.335954
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "I want to know what are the store hours on Thursday"
+          }
+        ],
+        "role": "user"
+      },
+      "invocationId": "e-28ed4133-1c34-4722-bda6-2d297fdfe733",
+      "author": "user",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "nodeInfo": {
+        "path": ""
+      },
+      "id": "9701d601-5ca4-4393-abcc-302a44f2c6b0",
+      "timestamp": 1781723127.805859
+    },
+    {
+      "modelVersion": "gemini-2.5-flash",
+      "content": {
+        "parts": [
+          {
+            "functionCall": {
+              "id": "adk-55c21c18-54ff-4620-8b7c-9f79efce6285",
+              "args": {
+                "search_query": "What are the store hours on Thursday?"
+              },
+              "name": "datastore_search_tool"
+            },
+            "thoughtSignature": "CoQCAY89a1979VFXUYXGktWASznkOgzC4iZnsSN0Dji29Ydo0qNtbpTbnmFSoRuYpIbxWUX2hH5dtRjo1gUafWVDefHextuZPN17gj_WIiIbaMjmEfJzbAzlx6rdsMPHAYtOhiIblAvczDZcqkWrCPkEOn6YizeGJDzZzl6RBJDjXTycDTY6h0lI1GgxYHEbJv14NTbqOZoiElZ4NQ7BmTkKt8c8NyEcl-53qJUFGcG0Nf6R4AfDHIgpCzhoZyIYulfnqVbRJXnS1Rci-e92qj_d6bCrP3uCJkRJZzkfbPT4myFIbsP1L3W-umvF2TEl63NR-w1qzWTVim0NAWi8msAmztSyOf8="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "usageMetadata": {
+        "candidatesTokenCount": 17,
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 17
+          }
+        ],
+        "promptTokenCount": 757,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 757
+          }
+        ],
+        "thoughtsTokenCount": 45,
+        "totalTokenCount": 819,
+        "trafficType": "ON_DEMAND"
+      },
+      "avgLogprobs": -0.5971072701846852,
+      "invocationId": "e-28ed4133-1c34-4722-bda6-2d297fdfe733",
+      "author": "bettys_bird_boutique_agent",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "nodeInfo": {
+        "path": "bettys_bird_boutique_agent@1"
+      },
+      "longRunningToolIds": [],
+      "id": "5436a171-d807-4ff6-8919-475aedd2a388",
+      "timestamp": 1781723127.8128698
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "functionResponse": {
+              "id": "adk-55c21c18-54ff-4620-8b7c-9f79efce6285",
+              "name": "datastore_search_tool",
+              "response": {
+                "result": [
+                  "Sunday: noon - 5pm\nMonday: Closed\nTuesday: 9am - 5pm\nWednesday: 8am - 8pm\nThursday: 9am - 5pm\nFriday: 9am - 3pm\nSaturday: 9am - 8pm"
+                ]
+              }
+            }
+          }
+        ],
+        "role": "user"
+      },
+      "invocationId": "e-28ed4133-1c34-4722-bda6-2d297fdfe733",
+      "author": "bettys_bird_boutique_agent",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "nodeInfo": {
+        "path": "bettys_bird_boutique_agent@1"
+      },
+      "id": "b10e2116-a8c5-4dd7-bcbd-a67532ceecad",
+      "timestamp": 1781723131.129795
+    },
+    {
+      "modelVersion": "gemini-2.5-flash",
+      "content": {
+        "parts": [
+          {
+            "text": "Our store hours on Thursday are from 9 AM to 5 PM. Is there anything else I can assist you with regarding our boutique or your feathered friends?",
+            "thoughtSignature": "Cp0CAY89a18mfyjElFS7howxl1dO9p7xzN3hxdT9Fkclejtsv2WsNqK6Sf7nQA-R3QrASezJ3Ogu2cAwbC5r28BnkWKcUK75OfpDZlIulOLAD4M_GDq0f8cCvM9DSoX0wBQAl2_pJff9e469tt4HpRYcrx62IN6G-gnFLTD525kzv1aocGfhXOCqecQn2iFjViWAwwdmSgwQGPD0XD_o-Z3uaLgLDuWmfTjRgh8wVm_OGGXhh2pdcP1Xs2-MG7J5sNbTAAeAbzVpRXd1Lg2w30_cipaJFvyyL1BRkyznhAmd9NBEM0YtrfQW1ivq8Z0ih6xy_qh8Hv3nacFUSPS6ZJvSRsmw-ffkE02vDCuXRIIHloQVQOdEnIIgesIakUQ0"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "usageMetadata": {
+        "candidatesTokenCount": 32,
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 32
+          }
+        ],
+        "promptTokenCount": 887,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 887
+          }
+        ],
+        "thoughtsTokenCount": 64,
+        "totalTokenCount": 983,
+        "trafficType": "ON_DEMAND"
+      },
+      "avgLogprobs": -0.7571402192115784,
+      "invocationId": "e-28ed4133-1c34-4722-bda6-2d297fdfe733",
+      "author": "bettys_bird_boutique_agent",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "nodeInfo": {
+        "path": "bettys_bird_boutique_agent@1"
+      },
+      "id": "4431e327-9a02-4678-a29b-50058ad88dad",
+      "timestamp": 1781723131.146424
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "And is the store open today?"
+          }
+        ],
+        "role": "user"
+      },
+      "invocationId": "e-71cba940-f899-481d-87fb-f82f67848920",
+      "author": "user",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "nodeInfo": {
+        "path": ""
+      },
+      "id": "e85f01a5-be0b-47d9-a583-3adc7cc4d918",
+      "timestamp": 1781723145.4755788
+    },
+    {
+      "modelVersion": "gemini-2.5-flash",
+      "content": {
+        "parts": [
+          {
+            "functionCall": {
+              "id": "adk-a6716db0-f828-40f9-a070-252c72b34ef0",
+              "args": {},
+              "name": "get_current_date"
+            },
+            "thoughtSignature": "CpsDAY89a181C_p43ZI3a-THNa3CNc44Zh4UVvJm_5u0TsVB9cwMcxM34fHBSznsv0PP2E2C7yqqS8HODiISGAJLYjX6C4VYcDK_kBWiwqDH8w-soR_0rRoVVRttzgncaqKa30XleHzq-R63rsiBA2UWZzM8_cAdHjnmgEiMl7MM-Ph0ZOfPby9zr6KunpGcVaBJaSlE29B0e1gpHLb3ATgYfnpRM9MYgKU3X_IzNbDYcXUcx9xIfzGPvbCRU08xxolE13C0Yj7YlSAgSk4GFXKDrei7AxqHgmRG1FAqJAZroeOtO9XbzJcnspndB0XwITR33NZMk3zA1j0I8eMzaN4ZUzIEPbzbsTCGMRrckhOe4AVjJoV6WkEdWA-9xGxgTymxHRCIbnmLrqZZdQt3_saiiluVkX0uDRqAFlL8uLaB2_GzJ1vYOjYnQCxKVGJd4mF46pS1IpUMK0iyTSdVtKxxEqABx9kiLQI-mshOjjzk9hUZ_Ys5PeFpdvtqbkikpJq8WiwmrrhL5El_IMyU0ZIEOMTxilOuS14qaPGs"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "usageMetadata": {
+        "candidatesTokenCount": 5,
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 5
+          }
+        ],
+        "promptTokenCount": 990,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 990
+          }
+        ],
+        "thoughtsTokenCount": 92,
+        "totalTokenCount": 1087,
+        "trafficType": "ON_DEMAND"
+      },
+      "avgLogprobs": -2.3973562240600588,
+      "invocationId": "e-71cba940-f899-481d-87fb-f82f67848920",
+      "author": "bettys_bird_boutique_agent",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "nodeInfo": {
+        "path": "bettys_bird_boutique_agent@1"
+      },
+      "longRunningToolIds": [],
+      "id": "b72642c4-bd6e-4276-b2ce-97ce1ae56814",
+      "timestamp": 1781723145.4831061
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "functionResponse": {
+              "id": "adk-a6716db0-f828-40f9-a070-252c72b34ef0",
+              "name": "get_current_date",
+              "response": {
+                "result": "2026-06-17T12:05:47.040800"
+              }
+            }
+          }
+        ],
+        "role": "user"
+      },
+      "invocationId": "e-71cba940-f899-481d-87fb-f82f67848920",
+      "author": "bettys_bird_boutique_agent",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "nodeInfo": {
+        "path": "bettys_bird_boutique_agent@1"
+      },
+      "id": "c20537f1-a0ea-4012-91e7-50d6fb31bbde",
+      "timestamp": 1781723147.040972
+    },
+    {
+      "modelVersion": "gemini-2.5-flash",
+      "content": {
+        "parts": [
+          {
+            "functionCall": {
+              "id": "adk-eddced06-f327-4178-963f-c536daf982d7",
+              "args": {
+                "search_query": "What are the store hours on Wednesday?"
+              },
+              "name": "datastore_search_tool"
+            },
+            "thoughtSignature": "CowDAY89a1_X-4d0DO72eCkHtNCp_-ltUMjGhmbNudKwuxWyOVN5LOGNsKjTxWF_BHm6yF7TDHWH23BkVV31JkdJqHtzIH8H46ERWOa_zQu5iYwmnHVXwhImq8TF1ioLt2Z1Ju7D4rAJJZ9xcKrpWe6MnSD4d-cBGcqYWQ_G8fYVjpAYMcVyAAVTou3tXcoVFeIG5UB2bs_FPBcGNIRZjwaHPurwbZ5K-1Zi1WLELaWvrrhCTCTEyYKo9G-Z00sZ6Hz_8ZolLlvJLjG_en_7ek-p4-tiMGHDrCWWZ85t-qW_iKWbMpNYazxcNtx93CPhy3QTIPkmWEH806--YR784zV4QaOVkjc5vcMJzwTVa0MKZ2zg5SbFmNvPJOStpZWkDyzvZbRyoSYcZj8LkpjwoaLhX5zd8Jqswxt6Y9bRb1HlrIFP75oIDgLikEzcyLhNv91fHRpIcudIPW8n2bbuN1mu3QpwQdym6O4utKxi5nj8d-xgCWDrrYwU_H0RcbVXpf1mRzu6iAk_buT7NoR6"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "usageMetadata": {
+        "candidatesTokenCount": 17,
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 17
+          }
+        ],
+        "promptTokenCount": 1119,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1119
+          }
+        ],
+        "thoughtsTokenCount": 108,
+        "totalTokenCount": 1244,
+        "trafficType": "ON_DEMAND"
+      },
+      "avgLogprobs": -1.714602077708525,
+      "invocationId": "e-71cba940-f899-481d-87fb-f82f67848920",
+      "author": "bettys_bird_boutique_agent",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "nodeInfo": {
+        "path": "bettys_bird_boutique_agent@1"
+      },
+      "longRunningToolIds": [],
+      "id": "d11fe0f8-c02d-4c2f-830f-106f366b1178",
+      "timestamp": 1781723147.0508978
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "functionResponse": {
+              "id": "adk-eddced06-f327-4178-963f-c536daf982d7",
+              "name": "datastore_search_tool",
+              "response": {
+                "result": [
+                  "Sunday: noon - 5pm\nMonday: Closed\nTuesday: 9am - 5pm\nWednesday: 8am - 8pm\nThursday: 9am - 5pm\nFriday: 9am - 3pm\nSaturday: 9am - 8pm"
+                ]
+              }
+            }
+          }
+        ],
+        "role": "user"
+      },
+      "invocationId": "e-71cba940-f899-481d-87fb-f82f67848920",
+      "author": "bettys_bird_boutique_agent",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "nodeInfo": {
+        "path": "bettys_bird_boutique_agent@1"
+      },
+      "id": "cdb11a96-5574-4133-86ff-c61f6624f143",
+      "timestamp": 1781723166.4945369
+    },
+    {
+      "modelVersion": "gemini-2.5-flash",
+      "content": {
+        "parts": [
+          {
+            "text": "Yes, we are open today, Wednesday, from 8 AM to 8 PM. We look forward to seeing you!",
+            "thoughtSignature": "CqQCAY89a1_i5zgKk0PklXYd1E8rLTE1jPjYug1AB_s6AygHfhy_vbAfFlE43sfAwE0-k1z28l9bKcKBlZH3qbnVxcGbKK3KUhVsbki1ao9ZcRMmRfRW2lvI2ucEg21r3UjSdJevxboBByMB9jXwhsosIKdx8a18d-xwQscBc9kojZnCodj4aHUH1xj_oCk5z5frSwFOefb9mqvxbCjaCJ32TJIE9kvIc5fQt3qzMCG-IssyS3GfowlKDKgCG92GOswMB7C0dMM28dDPfhVe5I1wy7muURebqy40SKk9tmk9Id_KQ3IAqLII-j3v4m7Bbr6LKWPq8sczPdBYr0uuweVIu2uR5CMfZyDjEqg2QdANTbb9_mzXKFPex0KIgZggFRS224AykQ=="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "usageMetadata": {
+        "candidatesTokenCount": 25,
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 25
+          }
+        ],
+        "promptTokenCount": 1312,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1312
+          }
+        ],
+        "thoughtsTokenCount": 77,
+        "totalTokenCount": 1414,
+        "trafficType": "ON_DEMAND"
+      },
+      "avgLogprobs": -0.5450060272216797,
+      "invocationId": "e-71cba940-f899-481d-87fb-f82f67848920",
+      "author": "bettys_bird_boutique_agent",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "nodeInfo": {
+        "path": "bettys_bird_boutique_agent@1"
+      },
+      "id": "56867091-6ee6-45d1-8938-9443cd33429c",
+      "timestamp": 1781723166.509282
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "Tell me a fun fact about the mascot of the store"
+          }
+        ],
+        "role": "user"
+      },
+      "invocationId": "e-7154809c-5592-4f5a-84cb-9d3eab17173c",
+      "author": "user",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "nodeInfo": {
+        "path": ""
+      },
+      "id": "60b38d48-d04e-4575-8a1f-d2f073836f4c",
+      "timestamp": 1781723246.3383439
+    },
+    {
+      "modelVersion": "gemini-2.5-flash",
+      "content": {
+        "parts": [
+          {
+            "functionCall": {
+              "id": "adk-b1f7b018-16cb-48ed-af7a-24219ab8bac3",
+              "args": {
+                "search_query": "fun fact about the mascot of Betty's Bird Boutique"
+              },
+              "name": "datastore_search_tool"
+            },
+            "thoughtSignature": "CusCAY89a1-XGsPBVQi4626jgkiCzvXhpAqTaGyZT5pY8cstVmcZTZ1ZhQrbWhNrU9csLsYmZRLC9QfeSyh3dCEiYZXz6gs8-OgrSnUz2QFKEFmuX5AN-p1op9O7mQTZAe7MXHO6q3NHKKIpCJZsd0G4dndBeAzATk7YX_9SgZYEwoePcBpoi3MZxB971yiK5jK7kBZEjoI_znsPcTHEAsq5eE2t3_Toh-bX0vvoPWD8-8Nlvyg6USHmvJt8XSvCqpp2ojGHONNdqxttpiuUbv23mbTNCS0VS0a7qq17-Q5kB5cw2NW-IdR1YO7L096YF0PLXm9TvDbVJ5Mb9LqhMx5NrB1cmPZPfieC877mlm3I2qlQmwXAOWsV_em-700o9pUs66RhUNMTaKELSRYO4sZlc82AqL_8v1J9KkDHkk5rP-eBoGY7JftA5gjTYBUtuq9O55Kn67sUuhZJFS2RWGLjiABsRz1iztrRsad8"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "usageMetadata": {
+        "candidatesTokenCount": 20,
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 20
+          }
+        ],
+        "promptTokenCount": 1425,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1425
+          }
+        ],
+        "thoughtsTokenCount": 71,
+        "totalTokenCount": 1516,
+        "trafficType": "ON_DEMAND"
+      },
+      "avgLogprobs": -0.86758394241333,
+      "invocationId": "e-7154809c-5592-4f5a-84cb-9d3eab17173c",
+      "author": "bettys_bird_boutique_agent",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "nodeInfo": {
+        "path": "bettys_bird_boutique_agent@1"
+      },
+      "longRunningToolIds": [],
+      "id": "f8aa673c-14d2-4091-be87-099a301f8c02",
+      "timestamp": 1781723246.3454452
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "functionResponse": {
+              "id": "adk-b1f7b018-16cb-48ed-af7a-24219ab8bac3",
+              "name": "datastore_search_tool",
+              "response": {
+                "result": [
+                  "Chloe is the newest member of the team, having recently graduated with a degree in\nornithology. Her deep understanding of bird behavior and health has made her an invaluable\nresource for both staff and customers. Chloe is passionate about avian enrichment and loves\nhelping customers design stimulating play areas for their birds. She owns a stunning cockatiel\nnamed Pip, who is a master of the wolf whistle.\nChloe's favorite bird-related fun fact is that the fastest bird in the world is the peregrine falcon,\nwhich can reach speeds of over 200 miles per hour during its hunting dive.\n\nLeo - The Store Mascot\n\nLeo, a Moluccan cockatoo, is the unofficial head of customer relations. He was adopted by Betty\nWinger herself after his previous owners could no longer care for him. Leo is now a permanent\nresident of Betty's Bird Boutique, where he has his very own elaborate cage and a special diet\nof gourmet seeds and fresh fruit. He loves to chat with customers, often greeting them with a\ncheerful \"Hello!\" and a head bob. He also loves to show off his dance moves whenever music is\nplaying.\nLeo has a particular fondness for new people and loves to lean forward and offer a wing to\nshake, a trick he learned from Betty Winger herself. His favorite treats are almonds, which he\nwill happily accept in exchange for a friendly \"Goodbye!\"\nSarah - Sales Associate\n\nSarah is a kind and patient sales associate who is known for her exceptional customer service.\nShe owns a pair of adorable zebra finches named Finn and Feathers. Sarah loves helping new\nbird owners feel confident in caring for their new pets. She has a talent for explaining complex\ntopics, like molting and feather health, in a way that’s easy to understand.\nA fun fact about Sarah is that she knows the sound of every single bird in her local park and can\nidentify them just by listening to their calls.\nBenjamin - Sales Associate\nBenjamin's enthusiasm for birds is contagious. He is the go-to person for all things toy-related.\nHe has a talent for creating unique, safe toys out of everyday materials. Benjamin owns a\ncharming budgie named Mochi and a sweet cockatiel named Sesame. He loves nothing more\nthan to help customers pick out the perfect new toy to keep their feathered friends entertained.\nHe once taught Mochi to say \"I love you,\" and he considers it one of his greatest\naccomplishments.",
+                  "Meet Our Flock!\n\nJames - Owner\n\nJames purchased Betty’s Bird Boutique in 2025 after a long career in finance. He’ll be the first to\nadmit that he didn’t know the first thing about birds when he took over the store. In fact, he was\nso clueless that he once tried to give a cockatoo a carrot stick with ranch dressing on it. Despite\nhis learning curve, his love for the store and its mission is as strong as his desire to provide the\nbest for his new friends. James has dedicated himself to learning everything he can about avian\ncare and has been known to spend hours watching documentaries and reading books about\nbird behavior. He now owns his own feathery friend, a charming green-cheeked conure named\nSheldon.\n\nHe's currently in the process of building an extensive bird library at home, much to the\namusement of his family. He’s also trying to perfect his whistle to be able to communicate with\nSheldon, though so far he’s only managed to teach him to make the sound of a ringing phone.\nMaria - Store Manager\nMaria has been with Betty’s Bird Boutique for over 15 years, starting as a part-time sales\nassociate in high school. Her passion for birds is infectious, and she has a knack for helping\ncustomers find the perfect toy or food for their companions. Maria is a proud parront to a flock of\nher own, including two boisterous African grey parrots named Apollo and Artemis, and a shy\nQuaker parrot named Olive. She’s an expert in bird nutrition and loves to share her knowledge\nof foraging and creating enriching environments.\nMaria’s favorite bird fact is that hummingbirds can fly backward. She also has a talent for\nmimicking the specific calls of various bird species, which she uses to greet the store's regular\navian visitors.\n\nDavid - Head of Inventory\nDavid, a lifelong bird lover, joined the team five years ago after volunteering at a local bird\nsanctuary. His expertise in identifying different bird species by their calls is legendary. He can\noften be found in the back room, humming along to the songs of the store’s various occupants.\nDavid owns a beautiful sun conure named Mango, who is known for his mischievous personality\nand his love of bell peppers.\nA fun fact about David is that he once successfully taught Mango to say \"I am Groot,\" and he\noften jokes that Mango has a better grasp of the line than he does.\nChloe - Avian Specialist",
+                  "Betty’s Bird Boutique started with the bird-brained vision of our founder - Betty Winger. In 1980,\nshe and her husband, Bob Winger, received a budgie as a wedding present. The tiny, feathered\nfriend, whom they named Pip, quickly stole their hearts and ignited an unexpected passion.\nBetty, a seasoned seamstress and lifelong animal lover, found herself frustrated by the lack of\nquality, fun accessories for Pip. The toys were dull, the perches uninspired, and the cages were,\nwell, just cages. Driven by a desire to provide Pip with a stimulating and comfortable life, she\nbegan to design and sew her own custom bird items. What started as a hobby to entertain her\nbeloved pet soon evolved into something more.\nWord of Betty’s creations spread like wildfire throughout her local bird club. Other bird\nenthusiasts were captivated by the vibrant, handmade rope perches, the durable, chew-safe\ntoys, and the cozy, fleece-lined tents she created. Encouraged by the demand and the support\nof her community, Betty started selling her items at local craft fairs. The positive feedback was\noverwhelming, with customers praising the quality and creativity of her products.\nBy 1985, the hobby had officially outgrown the garage. With a small loan and Bob’s\nencouragement, Betty’s Bird Boutique opened its doors. The store was an instant success,\nbecoming a haven for bird lovers seeking high-quality, unique products for their feathered\ncompanions. Over the years, Betty and Bob have shared their store and their passion with bird\nbrethren worldwide, expanding their offerings to include many other essentials for birds and\ntheir human companions, with many products sourced from local suppliers or individual\ncraftspeople.\nIn 2025, after 45 years, Betty and Bob retired to spend time with the latest generation of their\nflock. We continue to honor Betty’s original vision: to bring a little extra joy and comfort to birds\neverywhere."
+                ]
+              }
+            }
+          }
+        ],
+        "role": "user"
+      },
+      "invocationId": "e-7154809c-5592-4f5a-84cb-9d3eab17173c",
+      "author": "bettys_bird_boutique_agent",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "nodeInfo": {
+        "path": "bettys_bird_boutique_agent@1"
+      },
+      "id": "f4ff28f0-b2c7-435a-a773-209432436db0",
+      "timestamp": 1781723249.6016781
+    },
+    {
+      "modelVersion": "gemini-2.5-flash",
+      "content": {
+        "parts": [
+          {
+            "text": "Our store mascot is Leo, a charming Moluccan cockatoo! A fun fact about Leo is that he loves to chat with customers, often greeting them with a cheerful \"Hello!\" and a head bob. He even shows off his dance moves when music is playing! He also loves to lean forward and offer a wing to shake, a trick he learned from Betty Winger herself. His favorite treats are almonds, which he'll gladly accept for a friendly \"Goodbye!\"",
+            "thoughtSignature": "CvoJAY89a18jijkJD3iErLx0UGwKVQLk9dzDsK5v3Zi9pwXw8ANLxXVFH1xagT02EjGahj1M4jPTpHCSiXNtoZGW_b9eR6FELrC9HW9sUHBhNSQNsq_jpIe6D738uviislJvJUP6sUichQppCUzQLVRtztM7T4uXhPUTPAp0qFHIKuK8XC7VdswiW1-u4ugd3ifqjP3LRWU1WHlj8n2qIUSeLqntS4A5ms34rveKiXjPmIH-pMcMBFJf5NV_f4i8gSGvieHFY_R2dgkMm1Mlque9vZaAfMf3kIrFEwAM1LqOYcY-xeAenDdRd8mgU_j_gCYCTgDfxtG2xTegPkSmbm7OqvYfHuT55DNDkQrxAK5ZsurySZkj9sd48Gwl6b2mOrLPPXPZ3qsUYLBUBl_yhZDReK903U2PoD4J4qF59LNuLWZvNbZBMxdrVqWCLcoZylpEY_1o5iM9l_DlzvTfA2uxQXXu9ekfDwJLTIObK_odtrWR4t68YdkHqt3rqEn2fPdTYftR4P9TnfvSt3GR8e9vTbut7rKN63ZaXLk_fzX5NCzv4g7m-CNGE3R_LfvjsZsFGGY3mxv3LMAH_tir5BmHc-O1tQBvuMohaJYLKbRF0ffqmUepUnVhSS7kVk-sostoY46J-VWJ1HwA0-aiIKnC8e5y2lL1wC_LLhgy1Jbs_LuD5OP_Js0xgFdeYc00DWINVl6Yz4D65nbx8-HsrnUtsP19G7QF5eB56m5qhElYz-xtgMb7CfpMzkdOiXEWv82tc748Y-YFW0F-Z29Ps3U-ROOVjysZGLIAlXP4ps8mrZdbirqhQNnBcpf8RONIEKnk2ew7m2cMlQ-v5fTfRAy_xM5Jg_DVvCthTCO6R055DMIHmgEsjaMjDuuYbpyi0E3S2_4jAefNoCVu6_IW4oze4yPxhy-qPVsw5yBQiLrYnJlMUlKGE_uj71bSi8w3uJdSCNJB4zpKUcdqJRZvTpmFusXP0RPPoHAwUz5nNuMzMKV5LR5pvmSC6-1SpzE7NllYYUseh2f_2n4-bUuXAZV2Ts-Na8i7IRdbdf2aSrANeLCY-qk6075GEtGv1yx0t08XbefN6QedgQ3qkjdVNitMdiFVuT-XGtpcYFKC6TqkvGdpftNOfjy2Fmq9A2nguyDLtAKVXOY8cU8AVQMRFWWFHI47F0q5DrGU39dIHhSPqGWyjjwc7hlpG_gwSGRVmuvz6nBcUJl8l8Okmm2NtfBp8rx2wIKc8lMwq7gOLKpVczDoMfXCsIwJJtnNlNwsg9pk8Sa3dbx7Ryk17IccBviSG7MoLbSREJlGT3o5R_z5dSjJD46aQoFplVtGAI2d016ZutlC59mQaZvlkNTWNZqgOTwVwFQYtiU6gTdVbBh1QSMZD3AeLmCOeBcfJiBsE_peBTeJ7mCUhnCDGYh3RstiJCrpzRr1zUu9-_WqEpZqBr4djAO_XzwidS4pK6tzj6LWbq6wjNxo4OTQRhz_ZM6a684wo9oyLSu9dqllC_Y_twfJI4xNZ4P8m7zeFRI6wH7A-hf9ewEx0VVbBD-p3rR4rKUMJ5Qp7zLnS7kmW7Tue-GcoMZ3QtAMyQDwtxY-hliVOMahCsCkWhve-DuRTb1hvPX4dZMojlmD2PBjwcNO6jhOvvg8c2hcrytUHdAA1NkhFs_20_nCLvWzUErpjMeC_iWd8-TsoAi5LZU="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "usageMetadata": {
+        "cacheTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1613
+          }
+        ],
+        "cachedContentTokenCount": 1613,
+        "candidatesTokenCount": 96,
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 96
+          }
+        ],
+        "promptTokenCount": 3007,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3007
+          }
+        ],
+        "thoughtsTokenCount": 283,
+        "totalTokenCount": 3386,
+        "trafficType": "ON_DEMAND"
+      },
+      "avgLogprobs": -0.4559969902038574,
+      "invocationId": "e-7154809c-5592-4f5a-84cb-9d3eab17173c",
+      "author": "bettys_bird_boutique_agent",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "nodeInfo": {
+        "path": "bettys_bird_boutique_agent@1"
+      },
+      "id": "fa7f2e85-b581-4ab9-89b3-45e3dc4be2b9",
+      "timestamp": 1781723249.6148539
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "Wait, who is Betty?"
+          }
+        ],
+        "role": "user"
+      },
+      "invocationId": "e-640d454a-68aa-4673-9302-cf424616911a",
+      "author": "user",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "nodeInfo": {
+        "path": ""
+      },
+      "id": "4931c641-5181-4e19-ae08-9585520bc95d",
+      "timestamp": 1781723277.1274822
+    },
+    {
+      "modelVersion": "gemini-2.5-flash",
+      "content": {
+        "parts": [
+          {
+            "functionCall": {
+              "id": "adk-1d303709-fc11-49a0-baa8-c2743bf88820",
+              "args": {
+                "search_query": "who is Betty Winger"
+              },
+              "name": "datastore_search_tool"
+            },
+            "thoughtSignature": "CoADAY89a18LqqbykaN_XWRWJ_MdJnmQ9oPmfSD0t8TuuCKpqrHS3DoNh-AXxuW_fzFhSAxRVK8XUWaKWTgom6D0OSaQNKtwRJVTzsoXztBja2Lw-f4t0WbRgmBTOXdAivG0GwJcOvPsC3wN-YStcrU5gyPwLRNZ_8B8lZnjWkOE0-65jkTT0783zj4gZnfNOAD3mNhkR2k13K1vaMsgQLQgact8qdbQIqujut3sJIbY8J_h9aG_ZaLHaxSooPepOIzXeTw4TCRm2sMmI4vlWJcpgQTUTOijyEPiw2jyhaEplFj9_zOuWTuHVST1rGNTInBa6zuU8XFJmjbD2g8uELIR7mhFAoPL6zB3Rx7WRWf4f4CxPpdnUfdDdiscxgh3yyINttLiNcAKuO39tLGgAPast5BD8dUS3-ao9r8XRPDEwd9rmwuvTgVwcAp81LhQjKNvVJxjMBc_0OKrtvPYJqq4KxqgOmH5GXZIbgYI6avqaXSneQ8Xce6xWCPR44jgYKmd"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "usageMetadata": {
+        "candidatesTokenCount": 14,
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 14
+          }
+        ],
+        "promptTokenCount": 3392,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3392
+          }
+        ],
+        "thoughtsTokenCount": 74,
+        "totalTokenCount": 3480,
+        "trafficType": "ON_DEMAND"
+      },
+      "avgLogprobs": -2.3786994389125278,
+      "invocationId": "e-640d454a-68aa-4673-9302-cf424616911a",
+      "author": "bettys_bird_boutique_agent",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "nodeInfo": {
+        "path": "bettys_bird_boutique_agent@1"
+      },
+      "longRunningToolIds": [],
+      "id": "19c62b84-4fad-467b-8877-d5841c5f92af",
+      "timestamp": 1781723277.1343281
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "functionResponse": {
+              "id": "adk-1d303709-fc11-49a0-baa8-c2743bf88820",
+              "name": "datastore_search_tool",
+              "response": {
+                "result": [
+                  "Betty’s Bird Boutique started with the bird-brained vision of our founder - Betty Winger. In 1980,\nshe and her husband, Bob Winger, received a budgie as a wedding present. The tiny, feathered\nfriend, whom they named Pip, quickly stole their hearts and ignited an unexpected passion.\nBetty, a seasoned seamstress and lifelong animal lover, found herself frustrated by the lack of\nquality, fun accessories for Pip. The toys were dull, the perches uninspired, and the cages were,\nwell, just cages. Driven by a desire to provide Pip with a stimulating and comfortable life, she\nbegan to design and sew her own custom bird items. What started as a hobby to entertain her\nbeloved pet soon evolved into something more.\nWord of Betty’s creations spread like wildfire throughout her local bird club. Other bird\nenthusiasts were captivated by the vibrant, handmade rope perches, the durable, chew-safe\ntoys, and the cozy, fleece-lined tents she created. Encouraged by the demand and the support\nof her community, Betty started selling her items at local craft fairs. The positive feedback was\noverwhelming, with customers praising the quality and creativity of her products.\nBy 1985, the hobby had officially outgrown the garage. With a small loan and Bob’s\nencouragement, Betty’s Bird Boutique opened its doors. The store was an instant success,\nbecoming a haven for bird lovers seeking high-quality, unique products for their feathered\ncompanions. Over the years, Betty and Bob have shared their store and their passion with bird\nbrethren worldwide, expanding their offerings to include many other essentials for birds and\ntheir human companions, with many products sourced from local suppliers or individual\ncraftspeople.\nIn 2025, after 45 years, Betty and Bob retired to spend time with the latest generation of their\nflock. We continue to honor Betty’s original vision: to bring a little extra joy and comfort to birds\neverywhere.",
+                  "Chloe is the newest member of the team, having recently graduated with a degree in\nornithology. Her deep understanding of bird behavior and health has made her an invaluable\nresource for both staff and customers. Chloe is passionate about avian enrichment and loves\nhelping customers design stimulating play areas for their birds. She owns a stunning cockatiel\nnamed Pip, who is a master of the wolf whistle.\nChloe's favorite bird-related fun fact is that the fastest bird in the world is the peregrine falcon,\nwhich can reach speeds of over 200 miles per hour during its hunting dive.\n\nLeo - The Store Mascot\n\nLeo, a Moluccan cockatoo, is the unofficial head of customer relations. He was adopted by Betty\nWinger herself after his previous owners could no longer care for him. Leo is now a permanent\nresident of Betty's Bird Boutique, where he has his very own elaborate cage and a special diet\nof gourmet seeds and fresh fruit. He loves to chat with customers, often greeting them with a\ncheerful \"Hello!\" and a head bob. He also loves to show off his dance moves whenever music is\nplaying.\nLeo has a particular fondness for new people and loves to lean forward and offer a wing to\nshake, a trick he learned from Betty Winger herself. His favorite treats are almonds, which he\nwill happily accept in exchange for a friendly \"Goodbye!\"\nSarah - Sales Associate\n\nSarah is a kind and patient sales associate who is known for her exceptional customer service.\nShe owns a pair of adorable zebra finches named Finn and Feathers. Sarah loves helping new\nbird owners feel confident in caring for their new pets. She has a talent for explaining complex\ntopics, like molting and feather health, in a way that’s easy to understand.\nA fun fact about Sarah is that she knows the sound of every single bird in her local park and can\nidentify them just by listening to their calls.\nBenjamin - Sales Associate\nBenjamin's enthusiasm for birds is contagious. He is the go-to person for all things toy-related.\nHe has a talent for creating unique, safe toys out of everyday materials. Benjamin owns a\ncharming budgie named Mochi and a sweet cockatiel named Sesame. He loves nothing more\nthan to help customers pick out the perfect new toy to keep their feathered friends entertained.\nHe once taught Mochi to say \"I love you,\" and he considers it one of his greatest\naccomplishments."
+                ]
+              }
+            }
+          }
+        ],
+        "role": "user"
+      },
+      "invocationId": "e-640d454a-68aa-4673-9302-cf424616911a",
+      "author": "bettys_bird_boutique_agent",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "nodeInfo": {
+        "path": "bettys_bird_boutique_agent@1"
+      },
+      "id": "4da55bd7-94b7-4dfd-86cb-1d8192b5fa71",
+      "timestamp": 1781723279.66016
+    },
+    {
+      "modelVersion": "gemini-2.5-flash",
+      "content": {
+        "parts": [
+          {
+            "text": "Betty Winger is the founder of Betty's Bird Boutique! She started the store in 1985 after her passion for birds was ignited by her wedding present, a budgie named Pip. She began by designing and sewing her own custom bird items due to the lack of quality accessories available, and her hobby eventually grew into our wonderful boutique. She and her husband, Bob, retired in 2025.",
+            "thoughtSignature": "CpUDAY89a1-UqAuwpKvVzt96hjuXDooRxhgcYjVVQA7wG1BSiBLZ7a-it9rKMV1xG_2MLq3FbTRN2_qrR_cRcplyD63fGZY2GeAM3ZmGccOL_WF5s_EgAxnRUo7WGvX2R6OU9XxlctNFgwh-_ng9koNpt7NX99gxcpn1N4NuGjIFtUr7OCBU28eIZ6X388EYDcWWjcv59SlSDpm363RdSC5t7IJvXWSWdiyWjGe6DoUkbPitKVO-aHA7DA-R5zLShnWHoZvjeBDgd5BJWdhsriEyim7NRY9FCYNtA59Rg8XZ13KIO9OAnwlmRbASq4OsP93G_WTG8pUh614hbOY9e26Ah6jq82JlFHJTj6UWfsQf3UCu5H3lnqEaS7XnBTMOHg3td96MhyrmSYY10OLw3D-vN2Am8GlWYbuk66rkbKk3xT59q2YJoYPZHd_x3qXgO163Y2PmlTXFjD3lNUcuGqsAYlwTbShMv1YvWIZhrVznIG4Rzm6Ym3CVQ-GsUuVakZb5JIe8aruFjTXC8UAzQgyXfFjOB2Ya"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "usageMetadata": {
+        "candidatesTokenCount": 86,
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 86
+          }
+        ],
+        "promptTokenCount": 4435,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 4435
+          }
+        ],
+        "thoughtsTokenCount": 89,
+        "totalTokenCount": 4610,
+        "trafficType": "ON_DEMAND"
+      },
+      "avgLogprobs": -0.39458465576171875,
+      "invocationId": "e-640d454a-68aa-4673-9302-cf424616911a",
+      "author": "bettys_bird_boutique_agent",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "nodeInfo": {
+        "path": "bettys_bird_boutique_agent@1"
+      },
+      "id": "2124293a-6963-4698-9abb-a14a486b4aae",
+      "timestamp": 1781723279.673747
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "What is a budgie?"
+          }
+        ],
+        "role": "user"
+      },
+      "invocationId": "e-b0acf98a-b0a3-4c64-802e-59f0cc57fe0a",
+      "author": "user",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "nodeInfo": {
+        "path": ""
+      },
+      "id": "bf650724-97ba-4dd7-870c-0750cd3dcf4e",
+      "timestamp": 1781723326.738559
+    },
+    {
+      "modelVersion": "gemini-2.5-flash",
+      "content": {
+        "parts": [
+          {
+            "functionCall": {
+              "id": "adk-73fb7e19-5696-4ce6-b26b-6ce8fbcebebc",
+              "args": {
+                "request": "What is a budgie?"
+              },
+              "name": "web_search_agent"
+            },
+            "thoughtSignature": "CtICAY89a1_hYPIiS6Lbd32RiOqdglY2ps_fd60uJkZuuOzyna_kvLcqbqZU2Dal1cb151HdKYkE6Utx2tvXRXYay38cgaieDDj7W1SSN3rtBeRqLooEKnpl3dJ9r9GDXNYCrEog6TkPXVovnUFXh-MzG4qaJ81UMU0OQsjnbFblaT9IZ6gviEr60ohc9mnb6zuXVh7CFy1hG-x3y9D-Fv7lV3MNrbOUIcPUsfUPgHSTtSkHBJD6bb7Sz4rcRQyXhdu0K51KA6vovHBKpEiKs7WI6bZXdSS4KNWAMiVilMVHcFSEDgAsZJqcbMCbHWup3TsDFbLmgmQyrzM6SKTrwH5S3Z8AxHRwSolT7GQo8P9LMv8ZXfuBAY4UNx2SycOM4UAU0BrG0cWthCOvTktLBt_EeUmphvhuYZvPTYUcxJNcw83qp9726K8zomUuIp8Qb05Bl5M="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "usageMetadata": {
+        "cacheTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 4273
+          }
+        ],
+        "cachedContentTokenCount": 4273,
+        "candidatesTokenCount": 12,
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 12
+          }
+        ],
+        "promptTokenCount": 4616,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 4616
+          }
+        ],
+        "thoughtsTokenCount": 65,
+        "totalTokenCount": 4693,
+        "trafficType": "ON_DEMAND"
+      },
+      "avgLogprobs": -1.5418817202250164,
+      "invocationId": "e-b0acf98a-b0a3-4c64-802e-59f0cc57fe0a",
+      "author": "bettys_bird_boutique_agent",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "nodeInfo": {
+        "path": "bettys_bird_boutique_agent@1"
+      },
+      "longRunningToolIds": [],
+      "id": "93a089e8-a5e5-4cc0-a20e-b07a0b3297de",
+      "timestamp": 1781723326.746662
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "functionResponse": {
+              "id": "adk-73fb7e19-5696-4ce6-b26b-6ce8fbcebebc",
+              "name": "web_search_agent",
+              "response": {
+                "result": "A budgie, officially known as a budgerigar (*Melopsittacus undulatus*), is a small, long-tailed, seed-eating parrot native to Australia. It is also commonly called a common parakeet or shell parakeet. The name \"budgerigar\" is believed to be derived from an Aboriginal language, possibly meaning \"good food\".\n\nKey characteristics of budgies include:\n*   **Origin and Habitat** Wild budgies are found in the drier parts of Australia, inhabiting scrublands, open woodlands, and grasslands. They are nomadic birds, with their movements influenced by the availability of food and water.\n*   **Appearance** In their natural habitat, budgies are typically green and yellow with distinctive black, scalloped markings on their nape, back, and wings. They average about 18 cm (7 inches) in length and weigh 30-40 grams. Adults have a yellow face and forehead, iridescent blue-violet cheek patches, and black spots on their throats. The cere (the fleshy area above the beak) is typically blue in males and brown or tan in females. Through captive breeding, a wide variety of color mutations have been developed, including blues, whites, yellows, and greys, and even some with small crests.\n*   **Behavior and Socialization** Budgies are highly social birds that live in flocks. They are monogamous and form pair bonds. These birds are known for their intelligence, animated personalities, and ability to mimic human speech and household sounds with practice, making them popular pets.\n*   **Popularity as Pets** Budgies have been bred in captivity since the 19th century and are one of the most popular pet birds globally, ranking as the third most common pet after dogs and cats."
+              }
+            }
+          }
+        ],
+        "role": "user"
+      },
+      "invocationId": "e-b0acf98a-b0a3-4c64-802e-59f0cc57fe0a",
+      "author": "bettys_bird_boutique_agent",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "nodeInfo": {
+        "path": "bettys_bird_boutique_agent@1"
+      },
+      "id": "487dced8-e820-4dbc-9c49-0f83442b9735",
+      "timestamp": 1781723352.7919402
+    },
+    {
+      "modelVersion": "gemini-2.5-flash",
+      "content": {
+        "parts": [
+          {
+            "text": "A budgie, also known as a budgerigar, is a small, long-tailed, seed-eating parrot native to Australia. They are very popular as pets due to their intelligence, social nature, and ability to mimic sounds and speech! Wild budgies are typically green and yellow, but through selective breeding, they now come in a wide variety of colors. They are quite fascinating little birds!",
+            "thoughtSignature": "CvkCAY89a1-V2TfJWlofaiQ4eA_fBiN2XZQe4bHkI7eM9lVz77YbiMkjZqt-gzQZNBU1GfZ2XrlKJWaq2sr9LMU5XWQJyMDOCBZ3h0hUbL9nwixAasrZN6DJ9qrdYPMQ-1NaCNzZpDjo6_3EkMT7x10hw2qtnEcJi6q13j_qBs59npVK7NIvvExRtlIBdCjp8J2h1T_996b-jIaF6qGnpsFavfxv61T-3MvOgzJCLXlQI22DXOcsBL0olYh9Z9_Njp2nApBNkqfYAwA2m7jzx6emifkNW0FOzw7Nh8_tcM-LcoB3Hmj3CLLlu_bAp9GStbPQPFN16JvtQS567azfc5PAFaWopunkpqtUJ3H8FNsVB6W5W9DSyTu_HhidM6aNXfA_hVzfrY9Nc6WNw3O7A0IaDNAjV4V0eTBbt-0iHUrUTRSALov297MhUL_5ftYfnBc-Qr7gTrQatWucIov2F2bS-b76O7ZNxF5H0zkZcsw8_fsKCqDkUeaCveQ="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "usageMetadata": {
+        "cacheTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 4309
+          }
+        ],
+        "cachedContentTokenCount": 4309,
+        "candidatesTokenCount": 81,
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 81
+          }
+        ],
+        "promptTokenCount": 5066,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 5066
+          }
+        ],
+        "thoughtsTokenCount": 81,
+        "totalTokenCount": 5228,
+        "trafficType": "ON_DEMAND"
+      },
+      "avgLogprobs": -0.31634420230064864,
+      "invocationId": "e-b0acf98a-b0a3-4c64-802e-59f0cc57fe0a",
+      "author": "bettys_bird_boutique_agent",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "nodeInfo": {
+        "path": "bettys_bird_boutique_agent@1"
+      },
+      "id": "1aeb2bce-ebbb-487f-bfba-2e370b5c37e1",
+      "timestamp": 1781723352.810603
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "What do they eat?"
+          }
+        ],
+        "role": "user"
+      },
+      "invocationId": "e-a61d7fdb-1835-4b7e-9ab3-ac8bdada54c1",
+      "author": "user",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "nodeInfo": {
+        "path": ""
+      },
+      "id": "b3a0c482-b3ac-42ce-94a2-779abf5b482e",
+      "timestamp": 1781723373.7500951
+    },
+    {
+      "modelVersion": "gemini-2.5-flash",
+      "content": {
+        "parts": [
+          {
+            "functionCall": {
+              "id": "adk-74f20a3e-cab5-47cd-a736-b15c8813bbc9",
+              "args": {
+                "request": "What do budgies eat?"
+              },
+              "name": "web_search_agent"
+            },
+            "thoughtSignature": "CrkCAY89a1-EmX9gTGnCc_VsKOFHgNRccsJOnAWi3EZaq6CkilcXUHyNe0yoW5_i9sOxvw673Fd7lCqhzKBHwSh1GLYBtskFrZl40ogsoCSbKJulxiw_UO5pmWCjO6tTndGlR49mqLZn4vNUquojPKqfzdkm_4B3hxZCL4pmXbmRhHlfpWgCLlNFnzsPunuCC453Tn9FiwUr-bnhOC6rjXaJaOQljaoOu6_xNXArD656lmSrRCwv8AIJhftWxG-sUimj2NURmWsvSM3CjwXHD2oC4kIAvLXrAoZKwShlf8Ljwm0MfrrIlA6oMJ7XB6NQ911jiElDXUj689Zzafu4CCinuPXZpnRg_bApeU3WONIQqS5gSNYgTkwEX_WUzKhLYypB5XUsoE19cOFKoKo1LdsfqEY1weXOaohuhA=="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "usageMetadata": {
+        "cacheTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 4321
+          }
+        ],
+        "cachedContentTokenCount": 4321,
+        "candidatesTokenCount": 12,
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 12
+          }
+        ],
+        "promptTokenCount": 5233,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 5233
+          }
+        ],
+        "thoughtsTokenCount": 60,
+        "totalTokenCount": 5305,
+        "trafficType": "ON_DEMAND"
+      },
+      "avgLogprobs": -1.6956837972005208,
+      "invocationId": "e-a61d7fdb-1835-4b7e-9ab3-ac8bdada54c1",
+      "author": "bettys_bird_boutique_agent",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "nodeInfo": {
+        "path": "bettys_bird_boutique_agent@1"
+      },
+      "longRunningToolIds": [],
+      "id": "731dd08d-2add-4aba-8df7-12736ff633be",
+      "timestamp": 1781723373.7572339
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "functionResponse": {
+              "id": "adk-74f20a3e-cab5-47cd-a736-b15c8813bbc9",
+              "name": "web_search_agent",
+              "response": {
+                "result": "Budgies thrive on a varied and balanced diet that closely mimics their natural foraging habits in the wild. While wild budgies primarily consume grass seeds, pet budgies require a more diverse diet to ensure optimal health and prevent nutritional deficiencies. A well-balanced diet typically consists of high-quality pellets, fresh vegetables, and a smaller amount of fruits, with seeds offered as a treat.\n\n**Key Components of a Budgie's Diet:**\n\n*   **Pellets (60-80% of diet):** Veterinarians recommend that 60-80% of a budgie's diet should consist of high-quality, vet-formulated pellets or crumbles. These provide essential nutrients and are a healthier alternative to a seed-only diet, which can lead to obesity and other health issues.\n*   **Fresh Vegetables (20-30% of diet):** Fresh vegetables and leafy greens are crucial for vitamins and minerals. They should make up approximately 20-25% of the daily diet. Good options include:\n    *   Dark leafy greens: Kale, spinach (in moderation), broccoli, bok choy, Swiss chard, mustard greens, dandelion greens.\n    *   Other vegetables: Carrots, green beans, peas (in pods), cabbage, cauliflower, sweetcorn, sweet potato, bell peppers, zucchini, cucumber, pumpkin.\n    *   Vegetables should be washed thoroughly and cut into manageable pieces. Pale, watery vegetables like iceberg lettuce offer little nutritional value.\n*   **Fruits (5-10% of diet):** Fruits can be offered in small quantities, accounting for about 5-10% of the diet, as they are high in natural sugars. Safe fruits include:\n    *   Apples (without seeds), bananas, berries (strawberries, blueberries, raspberries), grapes, mango, kiwi, melon, nectarines, papaya, peaches (without pits), pears (without pips), plums (without pits).\n    *   Citrus fruits like oranges can be given, but highly acidic ones like lemons and limes can cause stomach upsets. Fruits should be washed and cut appropriately.\n*   **Seeds (less than 5% as treats):** While wild budgies eat seeds, in captivity, seeds should be a very small part of the diet, ideally less than 5%, and offered as treats or for training. Seed-only diets are a common cause of health problems due to nutritional imbalance. Nutrient-rich seed mixes that include fruits and vegetables can be given, but even these should be limited. Sprouted seeds are highly nutritious and can be a good addition.\n*   **Other additions:**\n    *   Cooked brown rice, quinoa, and plain oats can be offered in small amounts.\n    *   A small piece of hard-boiled egg or grated cheese can be given once a week for protein.\n    *   A cuttlebone and mineral block are important for calcium and other minerals.\n\n**Foods to Avoid:**\n\nSeveral foods are toxic or harmful to budgies and should never be given:\n\n*   **Avocado:** Highly toxic and can cause heart damage, respiratory distress, and sudden death.\n*   **Chocolate and Caffeine:** Contain substances that can overstimulate a bird's nervous system, leading to serious health issues or death.\n*   **Onions and Garlic:** Can cause digestive irritation and red blood cell damage.\n*   **Fruit Seeds and Pits:** Apple seeds, and the pits of cherries, apricots, peaches, and plums contain cyanide compounds.\n*   **Alcohol:** Never give alcohol to birds.\n*   **Salty and Fatty Foods:** Can lead to dehydration, kidney failure, and liver issues.\n*   **Rhubarb:** Toxic to budgies.\n*   **Raw Beans:** Many raw beans are toxic; it's best to avoid them unless specifically identified as safe and properly prepared (e.g., soaked and sprouted).\n*   **Junk food, processed snacks, and dairy products:** Offer little nutritional value and can be harmful.\n\nAlways ensure fresh, clean water is available for your budgie. Any changes to a budgie's diet should be introduced gradually to prevent digestive upset."
+              }
+            }
+          }
+        ],
+        "role": "user"
+      },
+      "invocationId": "e-a61d7fdb-1835-4b7e-9ab3-ac8bdada54c1",
+      "author": "bettys_bird_boutique_agent",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "nodeInfo": {
+        "path": "bettys_bird_boutique_agent@1"
+      },
+      "id": "a7914909-458d-4560-807c-bb6ac13cdb94",
+      "timestamp": 1781723387.074882
+    },
+    {
+      "modelVersion": "gemini-2.5-flash",
+      "content": {
+        "parts": [
+          {
+            "text": "Budgies need a varied and balanced diet to stay healthy! Here's a breakdown of what they typically eat:\n\n*   **Pellets:** These should make up the majority (60-80%) of their diet, as they provide essential nutrients.\n*   **Fresh Vegetables:** About 20-30% of their diet should be fresh veggies like kale, spinach (in moderation), broccoli, carrots, and sweet potato.\n*   **Fruits:** A small amount (5-10%) of fruits like apples (without seeds), bananas, berries, and mango can be given as treats.\n*   **Seeds:** While wild budgies eat seeds, for pet budgies, seeds should be a very small portion (less than 5%) and offered as treats, as a seed-only diet can lead to health issues.\n*   **Other additions:** Small amounts of cooked brown rice, quinoa, plain oats, and even a tiny bit of hard-boiled egg can be given occasionally. A cuttlebone and mineral block are also important for their calcium intake.\n\nIt's very important to avoid certain foods that are toxic to budgies, such as avocado, chocolate, onions, garlic, fruit seeds and pits (like apple seeds), alcohol, and overly salty or fatty foods. Always provide fresh, clean water!",
+            "thoughtSignature": "CtYDAY89a1-0pPY2JZMq9FkChgfVdnHkLBZZNkUPYU-DpeqV6Iq920w1Qdx_jWDCDJVM59-b8p4n89hZdBHjVyLS8PVcIWObBpi-DdVfxM7sm5BMcOXYAlzkGwSx2cmXrAwIlH_8cF1ArbPFh8bu3OWWGj2Z2lGz_PjtnrmgYLji7FaBVH8QIbz_ss341wy35Lku6Q0lhNpKONOyOkEDNvQiHp5mvedWcgRmYOuVigod73O9GNNrcy-fA4GKWNKOThUvRvtSiHqHaNPU8_Enj2SVZyvMDVj12ZsxpJuRcyWtBhTRF-pZPx341PQSuSXg2cXbqf6chtsuKrjCQ08DjAoP0_ulRo5X_U_r1HVgt5SLbpingw88hMmGWbbBwL9vxX9AUnvJ6q-jdP3sSKfPnIucCO7lbdaVqDfoKMPfUx0INwc1qMBX_xEMxo6FrifagGiXeQ55_ATRvF__6sAH3wNHNhT8ttnGuxwaLT7IDd6o2I7XAyotT-JctW4bOm5kd9crwviD2ZsYi_7mDDiS1HpFdcyhESJSunzjMKbuBx-5_8NZqSpmlCpljKvDiOF0hvdl41uiKx9FsZRqgZneItFxWjlNiCIe8OHotxHm-UY23NNYVZJTEQQ="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "usageMetadata": {
+        "cacheTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 6155
+          }
+        ],
+        "cachedContentTokenCount": 6155,
+        "candidatesTokenCount": 275,
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 275
+          }
+        ],
+        "promptTokenCount": 6187,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 6187
+          }
+        ],
+        "thoughtsTokenCount": 89,
+        "totalTokenCount": 6551,
+        "trafficType": "ON_DEMAND"
+      },
+      "avgLogprobs": -0.2510733864524148,
+      "invocationId": "e-a61d7fdb-1835-4b7e-9ab3-ac8bdada54c1",
+      "author": "bettys_bird_boutique_agent",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "nodeInfo": {
+        "path": "bettys_bird_boutique_agent@1"
+      },
+      "id": "f39de88e-9633-4c49-8aa5-dc2301ba6543",
+      "timestamp": 1781723387.089928
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "Can I buy that from you?"
+          }
+        ],
+        "role": "user"
+      },
+      "invocationId": "e-b3236c8f-0e90-488c-8fcb-9128862d8171",
+      "author": "user",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "nodeInfo": {
+        "path": ""
+      },
+      "id": "4ba91612-9af5-4bd8-99aa-5d881aad3b5b",
+      "timestamp": 1781723414.516062
+    },
+    {
+      "modelVersion": "gemini-2.5-flash",
+      "content": {
+        "parts": [
+          {
+            "functionCall": {
+              "id": "adk-4b6ce1e7-87d3-43be-86e9-dab181dbf41a",
+              "args": {},
+              "name": "get_all_products"
+            },
+            "thoughtSignature": "Cr4GAY89a1-8ZvEiu30sEpiwG9c5QUa-pEKtCgibb9nFUuYN2YG9Zl6AdpGs1ytxOPiMetv0aUmk-IzCpyIWPGpYDwsI2pZMGZJ6EDIA3CCUp1JSm5jQ9ViZLkVx1QT6tYguDh7pLC9uRHetPAQYSl0y3xyLOij1PU0T2Kdlwtunj_MrFlLKvg8AHt3ZR15RRfztXoH7vNuTnm2389oos4xvthuoy7J1KRkLuYFQpUSQKn56MP6fo0V3-PX36Dk1y0n_M4UhJprQK_KgbGI1UNqQQ-EIe6z0ENIwFjXsSSEaLN8K2Nb8Xjoa9ZxYaE_xX-W7h1ztrOOwlFJBtgJgjKL4teMTe290bpn9wROxIhq8znVBWaTlPetF-k06d-2OPL6PyPFNKU51SJPRWTmtd3fd95vkJicPMMOS5_kvRqZH8aFCJYm2iWDtTXQ7DlNhr0B2VyQ02khkmHrTSVOYpQBWQwDWQmkG4s5iXWPbInhF3_LFKz6hNSJSVJBEmnJIUcskYLEp8yc69Be0dTNcI9TExFI8g1dcIVx9AABrQC0nj-F5EWg_SIyMLJd9-w0ZINQikn98g2T9tQ6_vp9aBsBvSOB2XtI7g3VuHg9EaZAhmVlZg6-_Y8iWIwsD7VDvtT-Zgy2GSkv-UyfHNbIU3Ph2z5qEzQsKb1z0Ai_vO2t8fI8esFS0CSQb_te-Pa6N3rqU_2XyK9SuU7_YHQFHVvNy2iBBhiZQI8GUpfKP3QebGXIcYh_UMM6Ebq5dnpSEZur0n0BDbLtimgB9Fkx5bq0X9GZ7h2QpcPQ8w2iDuitOKkEngohr4-qmPg2hhNzAzrR-qTdnZJSB9iEAqC3I7Jx_PIU2pcpJTFHN10AUD_JgUyM06LCNpWt0Cl-4UF4LE9VrS62AJ7Q6_mr7p9zfkcYmpBzIox9l3IjFeUOuZS7ydgQ3_VcCubkR3Q0ZeRjdSX3_G-7bH-haVbr7n2rZAvrv12pEOJSvGBe8FUPxXBGID5wBhcy9Tjq4bPnOT20GzAn_XzKVQ5qZGd9iWUq17z1v5Ir3Aav9J3-Fo8cRP6ekVAO5C54yCx7MICGH-pOwko7I5OfiroHLR1i7h0Rd31M="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "usageMetadata": {
+        "cacheTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 4423
+          }
+        ],
+        "cachedContentTokenCount": 4423,
+        "candidatesTokenCount": 5,
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 5
+          }
+        ],
+        "promptTokenCount": 6558,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 6558
+          }
+        ],
+        "thoughtsTokenCount": 196,
+        "totalTokenCount": 6759,
+        "trafficType": "ON_DEMAND"
+      },
+      "avgLogprobs": -15.00658721923828,
+      "invocationId": "e-b3236c8f-0e90-488c-8fcb-9128862d8171",
+      "author": "bettys_bird_boutique_agent",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "nodeInfo": {
+        "path": "bettys_bird_boutique_agent@1"
+      },
+      "longRunningToolIds": [],
+      "id": "2cadfb8b-230f-4c02-acd2-d89e7b29c625",
+      "timestamp": 1781723414.5228539
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "functionResponse": {
+              "id": "adk-4b6ce1e7-87d3-43be-86e9-dab181dbf41a",
+              "name": "get_all_products",
+              "response": {
+                "result": "[{\"id\":1,\"product_name\":\"Bird Seed Mix\",\"price\":\"15.99\"},{\"id\":2,\"product_name\":\"Sunflower Seeds\",\"price\":\"22.50\"},{\"id\":3,\"product_name\":\"Suet Cakes\",\"price\":\"12.75\"},{\"id\":4,\"product_name\":\"Bird Feeder\",\"price\":\"25.00\"},{\"id\":5,\"product_name\":\"Bluebird House\",\"price\":\"35.50\"},{\"id\":6,\"product_name\":\"Bird Bath\",\"price\":\"75.99\"},{\"id\":7,\"product_name\":\"Cuttlebone\",\"price\":\"4.25\"},{\"id\":8,\"product_name\":\"Millet\",\"price\":\"8.00\"},{\"id\":9,\"product_name\":\"Parrot Pellets\",\"price\":\"28.99\"},{\"id\":10,\"product_name\":\"Finch \\u0026 Canary Food\",\"price\":\"10.50\"}]"
+              }
+            }
+          }
+        ],
+        "role": "user"
+      },
+      "invocationId": "e-b3236c8f-0e90-488c-8fcb-9128862d8171",
+      "author": "bettys_bird_boutique_agent",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "nodeInfo": {
+        "path": "bettys_bird_boutique_agent@1"
+      },
+      "id": "71555c4d-643d-45e8-b80f-8ebb5887ffae",
+      "timestamp": 1781723417.1273441
+    },
+    {
+      "modelVersion": "gemini-2.5-flash",
+      "content": {
+        "parts": [
+          {
+            "text": "Yes, we do! For budgies, we carry a high-quality **Bird Seed Mix** for $15.99, **Millet** for $8.00, and **Parrot Pellets** for $28.99, which are often suitable for budgies as well. We also have **Cuttlebone** for $4.25, which is great for their calcium intake.\n\nWhile we don't sell fresh fruits and vegetables, we highly recommend supplementing your budgie's diet with those.",
+            "thoughtSignature": "CvgJAY89a18eUIuheXnrWbiJ4hneTnes3UpnsnRp6amtLyIGm-k9-rJJcAqcnHbjA7Ztymjjxirh4EOhFhl7G-DRexHZyH_TH7agiqpM_sm2FtTkx-3Ig5-ZCTy39qs-lnmXHJOFPhKWFk7_IY9NI_7pm-Dxa7EF4T3sA_2AxZlb91YCaxaceVONxx2_d4X63m873_eQGjyaGX-8qmFQ2FuvKL_qP5mAwB8Mep6ISpBW3_EBWBh8ZyrEk8wy9vk711v7J0cewrNXTosJZ1c9OXRPlulUGqOLLNhb9Y_dxJ0qEFqQhrzufhkXiO1L87c4op6nIucxDX7EO0XhiQaXRGxWNMpsmej-3B3eEoxzRHit1CAKl5JhUSKAkrH5Z5mTTugrMj_epJSWs1BkBubJNmUWRz2f9YLmQyOS5FZ9AGrNc-tZDobtyClWLjYer0T9VpemODdTb2yMzfLY7KDcgCn-iUnoAPQqFjgCiB7WMVE7SXsFLaN5vgBAxKZa7Fod9cDm-ZGEyMwNSCiXIA66FL5MIhsKD7ZBbaCsuTa_XR-1auyFToUpJUhlu0YVlpU-HDvG1sqfCOxQI673M-XOpSq_H8OYk7WjkRADgbRxPYQ1F3iH9FCn6HiUoYOOLOO8FHcvpdXKuMScvRHPVIWuHGjxl9RVCJeA_Xsl7lzcWFJyMvSyjpfm7vHASAZmxxGWYXyyoj69bpzyxpnBVqqxAsrrbzyvYcttfkVlnMgigz_TGyIKpketuIaxYNs4V9eBGI6bPCX18aRkJqJ6EzIF_nWNLpVpw0pqBh5NNfHp2erARQz91JD7xGPrFwTNj8B8dcecVS2n0IylLxmoICFMZosn8CN44KXEvEeV5RbsrR53eqt5SiCXat_cXAh66CT5alIzPUcB2eq5Se6cPpJEgT4edv8B3AG15UeU27t5V4JvrZlKbagiH3dDnjpuaDbmgDXPFFvICht59-_SkzoH7EXkdZ0KRrQNjsQbuCNjS64V8aRAeRHR6yrapu_WiEfiuiN51ORpaDMtbonKf6IA5DYCbkfrqdGJhLX0J4m5oNruLzkYEAtvkgPBYSmfpp2HjwDptQMQ63ykndHvfcHA2zaX0BdmH9EdSeCBj5VMbMembmT-F-GW_knZWNUZyDmx6Zchjo5h9aZ8FQ6Ecx1t2TPiEaF0gy0Pqz5nil0UuPJlgzyKcOIgJoVvOCwwmxnjy90xwEF2VJHui9pQj7rCzwoZYD_k9YAUoc2W0quOYmLfJ76Gj5ZYAIUPwRULW6DSDomEDKTZnEaU0mmMPS_df-lDB4rwYEzlDKPEv8dJFpAoqk2xwLR_s6A-x3smRbKun9WcO0K2b51VSNiA8FoG_Klk3q4ViuHdWwrhLXo45VtJJQPzmUTvQ1eAqLmae4wFagh5r6zAMgByBCiVEPRHcqarhqzYCKN6u1fMCIX86Jmw3YT2fp-GY0JF2VzSqOiD7-jvvlJLJG66GspSzu1fxoxSpJDkdj4M47TY-z1IHapMr_xr9Oj6rS5PZSnahY21lITs3QFUXbnWPqkvYPYx_aeb-_sbI4iR7fnMvFPIs8OGvb1IAEqiK3N6mrphRLnNgPBuAYHDtyqimLAuufMnZYDtHcGHUesNu4xejPYNrcEOq3d5wl6uJXffP0Mjou3RFkakfs_wcgV8pNed0BRSjII2iW6bdTqmGRGw"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "usageMetadata": {
+        "cacheTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 6205
+          }
+        ],
+        "cachedContentTokenCount": 6205,
+        "candidatesTokenCount": 112,
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 112
+          }
+        ],
+        "promptTokenCount": 6972,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 6972
+          }
+        ],
+        "thoughtsTokenCount": 311,
+        "totalTokenCount": 7395,
+        "trafficType": "ON_DEMAND"
+      },
+      "avgLogprobs": -1.3649718420846122,
+      "invocationId": "e-b3236c8f-0e90-488c-8fcb-9128862d8171",
+      "author": "bettys_bird_boutique_agent",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "nodeInfo": {
+        "path": "bettys_bird_boutique_agent@1"
+      },
+      "id": "95314541-de72-474e-8729-b130873ce1fc",
+      "timestamp": 1781723417.139329
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "What would be the price of a bird feeder?"
+          }
+        ],
+        "role": "user"
+      },
+      "invocationId": "e-9bef510c-5966-43a6-a556-6f1a653436dc",
+      "author": "user",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "nodeInfo": {
+        "path": ""
+      },
+      "id": "d9d6c635-c740-46a9-9161-599a8b608c7a",
+      "timestamp": 1781723460.3307111
+    },
+    {
+      "modelVersion": "gemini-2.5-flash",
+      "content": {
+        "parts": [
+          {
+            "functionCall": {
+              "id": "adk-d1dca2b1-6213-485e-b2e4-62e136714041",
+              "args": {
+                "name": "Bird Feeder"
+              },
+              "name": "get_product_by_name"
+            },
+            "thoughtSignature": "Cq0BAY89a1_RyIfAxBcL3eCrNMc8lIP6AvEkdMXUMx7Eo6nmpMVHGqya2PPbjhLaRZQ4GXnJGaB1zzVxEMnZ20dQqny_dXmfvs9n4qih-d8cx20mnHAs25QowtDsckMDJrvyWP17APmxOB0FOdwGHDcLI1ZxIrblB9DpwD8BkZ6keCDNndc-ARRArur--_dOkOSGL0nghPEaOlRocLwyhKNlMw1wN_dX81nVWpcvTPQ="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "usageMetadata": {
+        "cacheTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 6243
+          }
+        ],
+        "cachedContentTokenCount": 6243,
+        "candidatesTokenCount": 11,
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 11
+          }
+        ],
+        "promptTokenCount": 7405,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 7405
+          }
+        ],
+        "thoughtsTokenCount": 36,
+        "totalTokenCount": 7452,
+        "trafficType": "ON_DEMAND"
+      },
+      "avgLogprobs": -0.3216037966988303,
+      "invocationId": "e-9bef510c-5966-43a6-a556-6f1a653436dc",
+      "author": "bettys_bird_boutique_agent",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "nodeInfo": {
+        "path": "bettys_bird_boutique_agent@1"
+      },
+      "longRunningToolIds": [],
+      "id": "31cf1603-e7f0-4b4d-a17e-0602e2a72cc9",
+      "timestamp": 1781723460.337697
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "functionResponse": {
+              "id": "adk-d1dca2b1-6213-485e-b2e4-62e136714041",
+              "name": "get_product_by_name",
+              "response": {
+                "result": "{\"id\":4,\"product_name\":\"Bird Feeder\",\"price\":\"25.00\"}"
+              }
+            }
+          }
+        ],
+        "role": "user"
+      },
+      "invocationId": "e-9bef510c-5966-43a6-a556-6f1a653436dc",
+      "author": "bettys_bird_boutique_agent",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "nodeInfo": {
+        "path": "bettys_bird_boutique_agent@1"
+      },
+      "id": "5e83ebf9-743e-4afd-af66-6dc4c2a80fef",
+      "timestamp": 1781723461.723646
+    },
+    {
+      "modelVersion": "gemini-2.5-flash",
+      "content": {
+        "parts": [
+          {
+            "text": "A bird feeder from Betty's Bird Boutique costs $25.00.",
+            "thoughtSignature": "CtUBAY89a1-a9gbocVOEUx9ut-rOWoUBIn_Mzmj8_it0StIA04yhtz2QtybbWX5Q-2nepB31oyZzT8ewp39gNNIKXs_9NrjXh_mCsJychfoEb7loucRtk4fu2CGzlgJpBy-4e4l5uIWcckTp7dBV6pI2DxdRMWgsxMHJAH2yyBI34jFXwmJak1nzQzCqeS2eKkVD1z9KMgXqmKHTuXMIlywvSVPm6yM9HWfIPPLEitolJloi6mmcCIUNBAjY0XfcwYGlAOf00yxO0qR5TcVB0BPzu47Sgyk5"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "usageMetadata": {
+        "cacheTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 7114
+          }
+        ],
+        "cachedContentTokenCount": 7114,
+        "candidatesTokenCount": 17,
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 17
+          }
+        ],
+        "promptTokenCount": 7481,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 7481
+          }
+        ],
+        "thoughtsTokenCount": 47,
+        "totalTokenCount": 7545,
+        "trafficType": "ON_DEMAND"
+      },
+      "avgLogprobs": -0.49184215770048256,
+      "invocationId": "e-9bef510c-5966-43a6-a556-6f1a653436dc",
+      "author": "bettys_bird_boutique_agent",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "nodeInfo": {
+        "path": "bettys_bird_boutique_agent@1"
+      },
+      "id": "5cd8a9a1-1081-4bf1-ba7b-bba570d1e406",
+      "timestamp": 1781723461.737377
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "You are awesome, thank you very much!"
+          }
+        ],
+        "role": "user"
+      },
+      "invocationId": "e-bf14e3bc-ab20-42fb-aa5b-5b6302298ab1",
+      "author": "user",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "nodeInfo": {
+        "path": ""
+      },
+      "id": "591d4999-76a7-4d2d-99cb-bd675c9f9bf8",
+      "timestamp": 1781723478.553555
+    },
+    {
+      "modelVersion": "gemini-2.5-flash",
+      "content": {
+        "parts": [
+          {
+            "text": "You're most welcome! It was my pleasure to assist you. If you have any more questions about birds or anything else at Betty's Bird Boutique, don't hesitate to ask. Have a wonderful day!"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "usageMetadata": {
+        "cacheTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 7112
+          }
+        ],
+        "cachedContentTokenCount": 7112,
+        "candidatesTokenCount": 44,
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 44
+          }
+        ],
+        "promptTokenCount": 7554,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 7554
+          }
+        ],
+        "totalTokenCount": 7598,
+        "trafficType": "ON_DEMAND"
+      },
+      "avgLogprobs": -0.18807686458934436,
+      "invocationId": "e-bf14e3bc-ab20-42fb-aa5b-5b6302298ab1",
+      "author": "bettys_bird_boutique_agent",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "nodeInfo": {
+        "path": "bettys_bird_boutique_agent@1"
+      },
+      "id": "76c0ae04-91d8-494b-b7a5-b701281f94ca",
+      "timestamp": 1781723478.5601652
+    }
+  ],
+  "lastUpdateTime": 1781723478.5601652
+}
