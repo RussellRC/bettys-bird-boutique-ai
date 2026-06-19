@@ -67,7 +67,6 @@ def search(
     return results
 
 
-# TODO: Implement a tool that calls search()
 def datastore_search_tool(search_query: str):
     """
     Searches for the requested information about the Betty’s Bird Boutique store.

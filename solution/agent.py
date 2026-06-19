@@ -8,7 +8,7 @@ from google.adk.tools import AgentTool
 from google.genai.types import GenerateContentConfig, HttpOptions, HttpRetryOptions
 from toolbox_core import ToolboxSyncClient
 
-from .search_agent import web_search_agent
+from .search_agent import search_with_grounding
 from .datastore import datastore_search_tool
 
 load_dotenv()
@@ -34,12 +34,19 @@ def get_current_date():
     """
     return datetime.now().isoformat()
 
+def get_current_day_of_the_week():
+    """
+    Returns the current day of the week, e.g., Monday, Tuesday, Wednesday, etc.
+    """
+    return datetime.now().strftime('%A')
+
 tools=[
     db_client.load_tool("get_product_by_name"),
     db_client.load_tool("get_all_products"),
     datastore_search_tool,
-    AgentTool(agent=web_search_agent),
+    search_with_grounding,
     get_current_date,
+    get_current_day_of_the_week
 ]
 
 # Create our agent
