@@ -1,7 +1,7 @@
 import os
 
 from google.adk import Agent
-from google.adk.tools import google_search
+from google.adk.tools import google_search, AgentTool
 from google.genai.types import GenerateContentConfig, HttpOptions, HttpRetryOptions
 
 # Definition of an agent tool that accesses Grounding with Google Search
@@ -13,15 +13,14 @@ instruction_file_path = os.path.join(script_dir, "search-prompt.txt")
 with open(instruction_file_path, "r") as f:
     instruction = f.read()
 
-# TODO: Implement
 model = "gemini-2.5-flash"
 
 tools = [
     google_search
 ]
 
-web_search_agent = Agent(
-    name="web_search_agent",
+search_with_grounding_agent = Agent(
+    name="search_with_grounding",
     description="An agent that can search the web for bird information.",
     instruction=instruction,
     model=model,
@@ -32,3 +31,5 @@ web_search_agent = Agent(
         )
     )
 )
+
+search_with_grounding = AgentTool(agent=search_with_grounding_agent)
